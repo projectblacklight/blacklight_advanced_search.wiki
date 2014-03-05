@@ -6,7 +6,7 @@ Over-ride the `advanced_search_form` partial, by creating a file in your local a
 
 Now, decide where you want to add your new input: Probably either right after the `advanced_search_fields` or right after the `advanced_search_facets`.  Wherever that is, add this code:
 
-~~~html
+~~~erb
 <div class="form-group advanced-search-facet">
   <%= label_tag "publication_date", :class => "col-sm-3 control-label" do %>
       Publication Year
